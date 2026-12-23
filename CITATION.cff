@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "TargetPhenome Atlas: a calibrated causal map of 1,440 druggable targets across 2,754 human phenotypes"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+authors:
+  - name: "[author names to be added]"
