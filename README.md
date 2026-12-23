@@ -2,8 +2,7 @@
 
 Static mirror of the TargetPhenome Atlas lookup portal.
 
-- GitHub Pages mirror (this site): https://obluezhu.github.io/targetphenome-atlas/
-- Live portal (primary): https://targetphenome-atlas.app.workbuddy.host/?sharecode=LKVJQLQB7V
+- Live portal (this site): https://obluezhu.github.io/targetphenome-atlas/
 - Archived dataset (citable): https://doi.org/10.5281/zenodo.25564400
 - Portal as a single self-contained HTML file: `index.html` (no external dependencies, works offline)
 
